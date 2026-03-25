@@ -1,0 +1,11 @@
+COL: id | NULLABLE: NO | DEFAULT: nextval('corretores_id_seq'::regclass)
+COL: username | NULLABLE: NO | DEFAULT: None
+COL: senha | NULLABLE: NO | DEFAULT: None
+COL: nome | NULLABLE: NO | DEFAULT: None
+COL: email | NULLABLE: YES | DEFAULT: None
+COL: telefone | NULLABLE: YES | DEFAULT: None
+COL: tipo | NULLABLE: YES | DEFAULT: 'corretor'::character varying
+COL: ativo | NULLABLE: YES | DEFAULT: true
+COL: created_at | NULLABLE: YES | DEFAULT: CURRENT_TIMESTAMP
+COL: cpf | NULLABLE: YES | DEFAULT: None
+COL: creci | NULLABLE: YES | DEFAULT: None

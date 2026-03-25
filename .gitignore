@@ -1,0 +1,36 @@
+# Grupo Band - Git Ignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv
+env/
+.env
+
+# Database & Backups
+*.db
+*.sql
+*.json
+backup_*.json
+FULL_DB_BACKUP_*.sql
+
+# Logs & Tmp
+*.log
+audit_report.txt
+out.txt
+evaluation_result*.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+Relatorio_Arquitetura_PortalBand.pdf
+cloudflared.exe
+liberar_porta_8000.bat
+
+# Node (if any)
+node_modules/
+dist/
+build/
